@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <title>Iron Freight — Hold the line</title>
+  <meta name="description" content="Escort the Aster relay core through a world under siege. Play Iron Freight, a tactical rail-defense game, on OpenGame.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Iron Freight">
+  <meta property="og:description" content="Hold the line. Get the train through. Play on OpenGame.">
+  <meta property="og:image" content="https://iron-freight.itetheagent.chatgpt.site/assets/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.webp">
+  <link rel="preload" href="assets/ChakraPetch-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="shell mast-inner">
+      <a class="brand" href="./"><span class="rail-mark" aria-hidden="true"></span> Iron Freight</a>
+      <nav aria-label="Main navigation">
+        <a href="#trailer">Trailer</a>
+        <a href="#mission">The mission</a>
+        <a href="#play">Platforms</a>
+      </nav>
+      <a class="mast-play" href="https://opengame.io/g/sqd5gw4ru9">Play on OpenGame</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <picture class="hero-art" aria-hidden="true">
+        <source media="(max-width: 670px)" srcset="assets/locomotive-mobile.webp">
+        <img src="assets/locomotive.webp" alt="" fetchpriority="high" width="1875" height="1075">
+      </picture>
+      <div class="shell hero-content">
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Tactical rail defense</p>
+        <h1 id="title">Iron <br>Freight</h1>
+        <p class="tagline">Hold the line. Get the train through.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://opengame.io/g/sqd5gw4ru9">Play on OpenGame</a>
+          <a class="button secondary" href="#trailer" data-play-trailer><span class="play-icon" aria-hidden="true"></span> Watch trailer</a>
+        </div>
+        <p class="play-note">Free in your browser. Opens on OpenGame.</p>
+      </div>
+      <div class="hero-spec" aria-hidden="true"><span></span> ASTER RELAY CONVOY</div>
+    </section>
+
+    <section class="footage shell" id="trailer" aria-labelledby="trailer-title">
+      <div class="section-line">
+        <h2 id="trailer-title">Official trailer</h2>
+        <span class="eyebrow footage-label">0:30 · 1080p</span>
+      </div>
+      <div class="monitor">
+        <video id="field-video" controls playsinline preload="none" poster="assets/trailer-poster.webp" aria-label="Iron Freight official trailer">
+          <source src="assets/trailer.mp4" type="video/mp4">
+          <track kind="captions" src="assets/trailer-en.vtt" srclang="en" label="English">
+          <a href="assets/trailer.mp4">Open the trailer video</a>.
+        </video>
+        <button type="button" class="video-start" hidden><span class="video-disc"><span class="play-icon" aria-hidden="true"></span></span><span>Play trailer</span></button>
+        <p class="video-error" hidden role="status">The video couldn’t load. <a href="assets/trailer.mp4">Open the video directly</a>.</p>
+      </div>
+    </section>
+
+    <section class="mission shell" id="mission" aria-labelledby="mission-title">
+      <div class="mission-copy">
+        <p class="eyebrow">The mission</p>
+        <h2 id="mission-title">Keep the <br>core moving.</h2>
+        <p>Escort the Aster relay core from Port Kestrel to Aster Station. Every departure carries forward the hull and salvage you saved on the last run.</p>
+        <dl class="manifest">
+          <div><dt>Operations per run</dt><dd>18</dd></div>
+          <div><dt>Regions</dt><dd>06</dd></div>
+          <div><dt>Tactical maps</dt><dd>21</dd></div>
+        </dl>
+      </div>
+      <figure class="field-chart">
+        <img src="assets/field-chart.webp" width="1280" height="800" loading="lazy" alt="The Salt Causeway tactical map with white rails and hostile approaches in red">
+        <figcaption><span class="signal" aria-hidden="true"></span> Salt Causeway <span>Kestrel Coast</span></figcaption>
+      </figure>
+      <div class="orders">
+        <article><h3>Fortify the track</h3><p>Build trackside guns and spend salvage on refits. Keep your rear defenses in place when pursuit trains enter the line.</p></article>
+        <article><h3>Divert power</h3><p>Stay in Drive to push for the next station, or coast while Weapons brings your heavy guns online.</p></article>
+        <article><h3>Choose the branch</h3><p>Throw the switch before the engine reaches it. Your route changes the terrain you’ll defend and the ground you have to cover.</p></article>
+      </div>
+    </section>
+
+    <section class="platforms" id="play" aria-labelledby="play-title">
+      <div class="shell platforms-inner">
+        <h2 id="play-title">Ready to dispatch?</h2>
+        <div class="platform-list">
+          <div class="platform"><div><h3>Desktop browser</h3><p>The full game on OpenGame.</p></div><a class="button primary" href="https://opengame.io/g/sqd5gw4ru9">Play on OpenGame</a></div>
+          <div class="platform"><div><h3>Android</h3><p>Beta access via Firebase App Distribution.</p></div><a class="button secondary" href="https://appdistribution.firebase.dev/i/6fa3d51f6abc7c62">Join Android beta</a></div>
+          <div class="platform"><div><h3>iOS</h3></div><span class="soon">Coming soon</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer">
+    <a class="brand" href="./"><span class="rail-mark" aria-hidden="true"></span> Iron Freight <small>by Kiishi</small></a>
+    <nav aria-label="Site information"><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="support/">Support</a></nav>
+  </footer>
+</body>
+</html>
