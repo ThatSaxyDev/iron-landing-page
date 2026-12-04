@@ -39,6 +39,7 @@ h1{text-transform:uppercase;font-size:clamp(5rem,11.1vw,10.75rem);line-height:.7
 .secondary{color:var(--ink);background:#1b1a17;border-color:#50483a}
 .secondary:hover{border-color:var(--amber);color:var(--amber)}
 .play-note{margin-top:.75rem;color:var(--muted);font-size:.98rem}
+.play-note-live{display:inline-flex;align-items:center;gap:.42rem;vertical-align:middle;color:var(--ink)}
 .play-icon{width:0;height:0;border-block:.3rem solid transparent;border-left:.49rem solid currentColor;display:inline-block}
 .hero-spec{position:absolute;right:var(--edge);bottom:2.5rem;color:#c5bcaa;display:flex;align-items:center;gap:.7rem}
 .hero-spec span{width:2.2rem;height:1px;background:var(--amber)}
