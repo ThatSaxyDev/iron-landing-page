@@ -32,20 +32,25 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="title">
-      <picture class="hero-art" aria-hidden="true">
-        <source media="(max-width: 670px)" srcset="assets/locomotive-mobile.webp">
-        <img src="assets/locomotive.webp" alt="" fetchpriority="high" width="1875" height="1075">
-      </picture>
+      <div class="hero-art" aria-hidden="true">
+        <picture class="hero-still">
+          <source media="(max-width: 670px)" srcset="assets/locomotive-mobile.webp">
+          <img src="assets/locomotive.webp" alt="" fetchpriority="high" width="1875" height="1075">
+        </picture>
+        <video class="hero-motion" muted loop playsinline preload="none" poster="assets/locomotive.webp" tabindex="-1" data-hero-motion data-src="assets/locomotive-loop.mp4" data-src-mobile="assets/locomotive-mobile-loop.mp4"></video>
+      </div>
       <div class="shell hero-content">
         <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Tactical rail defense</p>
         <h1 id="title">Iron <br>Freight</h1>
         <p class="tagline">Hold the line. Get the train through.</p>
         <div class="hero-actions">
+          <a class="button primary mac-download" href="downloads/Iron-Freight-1.0.0-15-macOS.dmg" download type="application/x-apple-diskimage" title="macOS 12 or later · Apple silicon" data-macos-only hidden><svg class="download-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M8 1v9m0 0L4.5 6.5M8 10l3.5-3.5M3 14h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></svg> Download for macOS</a>
           <a class="button primary" href="https://opengame.io/g/sqd5gw4ru9">Play on OpenGame</a>
-          <a class="button secondary" href="https://appdistribution.firebase.dev/i/6fa3d51f6abc7c62">Join Android beta</a>
+          <a class="button secondary" href="https://appdistribution.firebase.dev/i/6fa3d51f6abc7c62" data-hide-on-macos>Join Android beta</a>
           <a class="button secondary" href="#trailer" data-play-trailer><span class="play-icon" aria-hidden="true"></span> Watch trailer</a>
         </div>
         <p class="play-note">Free in your browser. <span class="play-note-live"><span class="signal" aria-hidden="true"></span> Android beta open now</span> · iOS coming soon.</p>
+        <p class="mac-note" data-macos-only hidden>Version 1.0.0 · Apple silicon · macOS 12 or later</p>
       </div>
       <div class="hero-spec" aria-hidden="true"><span></span> ASTER RELAY CONVOY</div>
     </section>
@@ -92,8 +97,9 @@
       <div class="shell platforms-inner">
         <h2 id="play-title">Ready to dispatch?</h2>
         <div class="platform-list">
+          <div class="platform platform-macos" data-macos-only hidden><div><h3>macOS</h3><p>Version 1.0.0 · Apple silicon · macOS 12+</p></div><a class="button primary" href="downloads/Iron-Freight-1.0.0-15-macOS.dmg" download type="application/x-apple-diskimage">Download for macOS</a></div>
           <div class="platform"><div><h3>Desktop browser</h3><p>The full game on OpenGame.</p></div><a class="button primary" href="https://opengame.io/g/sqd5gw4ru9">Play on OpenGame</a></div>
-          <div class="platform"><div><h3>Android</h3><p>Beta access via Firebase App Distribution.</p></div><a class="button secondary" href="https://appdistribution.firebase.dev/i/6fa3d51f6abc7c62">Join Android beta</a></div>
+          <div class="platform platform-android"><div><h3>Android</h3><p>Beta access via Firebase App Distribution.</p></div><a class="button secondary" href="https://appdistribution.firebase.dev/i/6fa3d51f6abc7c62">Join Android beta</a></div>
           <div class="platform"><div><h3>iOS</h3></div><span class="soon">Coming soon</span></div>
         </div>
       </div>
