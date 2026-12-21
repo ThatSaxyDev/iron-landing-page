@@ -51,12 +51,12 @@ function selectCut(cut) {
   const base = 'assets/iron-freight-' + cut;
   monitor.classList.toggle('portrait', portrait);
   buttons.forEach(button => button.setAttribute('aria-pressed', button.dataset.cut === cut));
-  monitor.querySelectorAll('a').forEach(link => link.href = base + '.mp4');
+  monitor.querySelectorAll('a').forEach(link => link.href = base + '.mp4?v=2');
   failure.hidden = true;
   start.hidden = playing || resumeAt > 0;
-  video.poster = base + '.webp';
+  video.poster = base + '.webp?v=2';
   video.preload = resumeAt ? 'metadata' : 'none';
-  video.src = base + '.mp4';
+  video.src = base + '.mp4?v=2';
   if (playing) playTrailer();
 }
 
