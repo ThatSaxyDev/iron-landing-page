@@ -21,11 +21,19 @@
 <h2>Landing page</h2>
 <p>The landing page serves artwork and video from the same site. The page code does not add analytics, advertising trackers, cookies, or account forms. The hosting provider may process request information, such as IP address and browser information, to deliver and secure the site. A private preview may require sign-in through its hosting provider.</p>
 <h2>Campaign saves</h2>
-<p>Iron Freight stores campaign progress and preferences locally on your device. On the web, this uses browser storage. Clearing the game’s site data, or deleting its local app data on Android or iOS, removes the save and settings.</p>
+<p>Iron Freight stores campaign progress and preferences locally on your device. On the web, this uses browser storage. Clearing the game’s site data, or deleting its local app data on Android, iOS or macOS, removes the save and settings. Native app builds also keep a locally generated telemetry install identifier and any unsent Telling events in local app storage.</p>
+<h2>Telling telemetry</h2>
+<p>Native Android, iOS and macOS release builds of Iron Freight send usage and diagnostic data to Telling, the analytics and crash-reporting service at telling-api.kiishi.live. The browser build does not send Telling telemetry.</p>
+<p>Telling receives app and device information (platform, OS version, device model, app version and build number), a locally generated install identifier stored on your device, a session identifier, and event timestamps. It also receives app open, first open, app update, and session start or end events, plus gameplay events for tutorial and mission activity. Gameplay events can include the tutorial source, mission identifier and name, mode, source, replay status, journey and leg, outcome, duration, hull remaining and lost, salvage, destroyed targets and integrity.</p>
+<p>The install identifier is generated on your device and sent to Telling as the user identifier, so Telling can group events from the same installation. Iron Freight does not add your name, email address or an account identifier to these events, and the telemetry code does not read your contacts, location, advertising identifiers or payment details.</p>
+<h2>Crash reports</h2>
+<p>Telling crash reporting records uncaught Flutter framework errors and uncaught platform errors. A crash report can include the error message, stack trace, app and device information, the install and session identifiers, and a short trail of recent app and gameplay events. Unsent events and crash reports are kept in local app storage for retry.</p>
+<h2>Update checks</h2>
+<p>Android and iOS builds send the platform, app version and build number to Telling when they check for an update. That request does not include the install identifier. macOS builds read a static update file from the Iron Freight website instead of contacting Telling for updates.</p>
 <h2>Android and iOS beta</h2>
 <p>Joining the Android or iOS beta opens Google Firebase App Distribution. Google handles the sign-in and invitation process. Firebase App Distribution may share your tester email and invitation or download status with the developer to administer the beta. See <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
 <h2>Support and your choices</h2>
-<p>If you email support, Kiishi uses your email address and the details you send to respond and investigate. Email <a href="mailto:kiishidart@gmail.com">kiishidart@gmail.com</a> for privacy questions or requests about information you have shared with Kiishi.</p>
+<p>Iron Freight does not provide an in-app telemetry or crash-reporting switch. Clearing the app’s data or reinstalling removes the local install identifier and any unsent events; later events use a new identifier. If you email support, Kiishi uses your email address and the details you send to respond and investigate. Email <a href="mailto:kiishidart@gmail.com">kiishidart@gmail.com</a> for privacy questions or requests about information you have shared with Kiishi.</p>
   </main>
   <footer class="shell footer">
     <a class="brand" href="../"><span class="rail-mark" aria-hidden="true"></span> Iron Freight <small>by Kiishi</small></a>
