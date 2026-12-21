@@ -111,3 +111,9 @@ section[id]{scroll-margin-top:1rem}
   .footer{align-items:flex-start;gap:1.3rem;padding-block:1.5rem}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}.hero-motion{display:none!important}}
+
+.cuts{display:flex;gap:.35rem;margin-bottom:.85rem}
+.cuts button{font:700 .82rem var(--display);letter-spacing:.05em;text-transform:uppercase;min-height:44px;padding:0 1rem;background:transparent;color:var(--muted);border:1px solid var(--line);cursor:pointer}
+.cuts button:hover,.cuts button[aria-pressed=true]{color:var(--amber);border-color:var(--amber);background:#221d16}
+.monitor.portrait{width:min(100%,46svh,490px);margin-inline:auto}
+.monitor.portrait video{aspect-ratio:9/16}

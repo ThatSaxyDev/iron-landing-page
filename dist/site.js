@@ -37,25 +37,56 @@ const video = document.querySelector('#field-video');
 const start = document.querySelector('.video-start');
 const failure = document.querySelector('.video-error');
 
-start.hidden = false;
+const formats = document.querySelector('.cuts');
+const buttons = formats.querySelectorAll('[data-cut]');
+const monitor = video.closest('.monitor');
+const source = video.querySelector('source');
+let resumeAt = 0;
+
+function selectCut(cut) {
+  const portrait = cut === 'portrait';
+  if (monitor.classList.contains('portrait') === portrait) return;
+  const playing = !video.paused;
+  if (video.readyState >= 1) resumeAt = video.ended ? 0 : video.currentTime;
+  const base = 'assets/iron-freight-' + cut;
+  monitor.classList.toggle('portrait', portrait);
+  buttons.forEach(button => button.setAttribute('aria-pressed', button.dataset.cut === cut));
+  monitor.querySelectorAll('a').forEach(link => link.href = base + '.mp4');
+  failure.hidden = true;
+  start.hidden = playing || resumeAt > 0;
+  video.poster = base + '.webp';
+  video.preload = resumeAt ? 'metadata' : 'none';
+  video.src = base + '.mp4';
+  if (playing) playTrailer();
+}
+
+video.addEventListener('loadedmetadata', () => {
+  if (resumeAt) video.currentTime = resumeAt;
+  resumeAt = 0;
+});
 async function playTrailer() {
   try {
     await video.play();
-    start.hidden = true;
     video.focus({ preventScroll: true });
   } catch (error) {
-    if (error.name !== 'AbortError') failure.hidden = false;
+    if (error.name === 'AbortError') return;
     start.hidden = true;
+    failure.hidden = error.name === 'NotAllowedError';
   }
 }
-
 start.addEventListener('click', playTrailer);
 document.querySelector('[data-play-trailer]').addEventListener('click', playTrailer);
 video.addEventListener('playing', () => {
   start.hidden = true;
   failure.hidden = true;
 });
-video.querySelector('source').addEventListener('error', () => {
+function showFailure() {
   start.hidden = true;
   failure.hidden = false;
-});
+}
+source.addEventListener('error', showFailure);
+video.addEventListener('error', showFailure);
+buttons.forEach(button => button.addEventListener('click', () => selectCut(button.dataset.cut)));
+formats.hidden = false;
+start.hidden = false;
+if (matchMedia('(max-width: 670px) and (orientation: portrait)').matches) selectCut('portrait');
