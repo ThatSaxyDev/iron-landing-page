@@ -8,7 +8,7 @@ python3 -m http.server 4175 --directory dist
 
 The browser CTA opens the Iron Freight Web Game. Android uses the creator’s Firebase App Distribution invite, and iOS is listed as coming soon. The site includes privacy, terms, support, and a short field guide.
 
-On desktop macOS browsers, the page reveals a direct Download for macOS CTA in the hero and Platforms section, linking to the Apple silicon, Developer ID-signed and notarized DMG at `dist/downloads/Iron-Freight-1.0.0-18-macOS.dmg`. Other platforms keep the existing layout.
+On desktop macOS browsers, the page reveals a direct Download for macOS CTA in the hero and Platforms section, linking to the Apple silicon, Developer ID-signed and notarized DMG at `dist/downloads/Iron-Freight-1.0.0-21-macOS.dmg`. Other platforms keep the existing layout.
 
 The hero is rendered from the Flutter game’s own menu locomotive. The still images are paired with seamless 8-second loops (`locomotive-loop.mp4` for desktop and `locomotive-mobile-loop.mp4` for small screens) captured from the same `MenuTrain` widget, so the train advances in place. Reduced-motion visitors and data-saver browsers keep the still image. The Salt Causeway map still comes from the creator’s CapCut export `merd.mp4`. The official 30-second trailer preserves the creator’s 1080p60 encode and audio mix, with the MP4 remuxed for progressive browser playback. It stays paused until requested.
 
