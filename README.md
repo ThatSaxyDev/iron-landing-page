@@ -6,7 +6,7 @@ A buildless page for Iron Freight. Serve the contents of `dist/` with a static w
 python3 -m http.server 4175 --directory dist
 ```
 
-The browser CTA opens the OpenGame listing. Android uses the creator’s Firebase App Distribution invite, and iOS is listed as coming soon. The site includes privacy, terms, support, and a short field guide.
+The browser CTA opens the Iron Freight Web Game. Android uses the creator’s Firebase App Distribution invite, and iOS is listed as coming soon. The site includes privacy, terms, support, and a short field guide.
 
 On desktop macOS browsers, the page reveals a direct Download for macOS CTA in the hero and Platforms section, linking to the Apple silicon, Developer ID-signed and notarized DMG at `dist/downloads/Iron-Freight-1.0.0-18-macOS.dmg`. Other platforms keep the existing layout.
 
