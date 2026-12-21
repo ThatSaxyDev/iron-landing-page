@@ -13,8 +13,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/icon.webp">
   <link rel="preload" href="assets/ChakraPetch-Bold.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="style.css?v=trailer2">
-  <script src="site.js?v=trailer2" defer></script>
+  <link rel="stylesheet" href="style.css?v=gallery1">
+  <script src="site.js?v=gallery1" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -86,10 +86,29 @@
           <div><dt>Tactical maps</dt><dd>21</dd></div>
         </dl>
       </div>
-      <figure class="field-chart">
-        <img src="assets/field-chart.webp" width="1280" height="800" loading="lazy" alt="The Salt Causeway tactical map with white rails and hostile approaches in red">
-        <figcaption><span class="signal" aria-hidden="true"></span> Salt Causeway <span>Kestrel Coast</span></figcaption>
-      </figure>
+      <div class="gallery-slot">
+        <figure class="field-chart" role="group" aria-label="Campaign gallery" aria-roledescription="carousel">
+          <div class="gallery-stage">
+            <img src="assets/gallery/terminal.webp" width="1920" height="1200" loading="lazy" draggable="false" alt="An arc tower chains lightning through attackers as the train reaches Blackout Terminal">
+            <button class="expand" type="button" aria-label="Expand gallery" hidden>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 8V2H8M12 2H18V8M18 12V18H12M8 18H2V12"/></svg>
+            </button>
+          </div>
+          <figcaption>
+            <div aria-live="polite" aria-atomic="true">
+              <strong>Blackout Terminal</strong>
+              <span>Last line of defense</span>
+            </div>
+            <div class="gallery-nav" hidden>
+              <span>01 / 08</span>
+              <button type="button" aria-label="Previous image">←</button>
+              <button type="button" aria-label="Next image">→</button>
+            </div>
+          </figcaption>
+          <div class="filmstrip" hidden></div>
+        </figure>
+        <dialog aria-label="Expanded campaign gallery"></dialog>
+      </div>
       <div class="orders">
         <article><h3>Fortify the track</h3><p>Build trackside guns and spend salvage on refits. Keep your rear defenses in place when pursuit trains enter the line.</p></article>
         <article><h3>Divert power</h3><p>Stay in Drive to push for the next station, or coast while Weapons brings your heavy guns online.</p></article>
