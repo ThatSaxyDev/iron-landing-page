@@ -107,7 +107,7 @@ section[id]{scroll-margin-top:1rem}
   .video-start{inset-block-end:2.5rem;gap:.45rem}
   .mission{grid-template-columns:1fr;padding-block:2.6rem 3.4rem}
   .orders{grid-template-columns:1fr;gap:1.3rem}
-  .platform{flex-wrap:wrap}.platform-android{align-items:flex-start}
+  .platform{flex-wrap:wrap}.platform-beta{align-items:flex-start}
   .footer{align-items:flex-start;gap:1.3rem;padding-block:1.5rem}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}.hero-motion{display:none!important}}
