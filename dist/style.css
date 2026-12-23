@@ -121,7 +121,12 @@ section[id]{scroll-margin-top:1rem}
 .gallery-stage img{height:auto;cursor:zoom-in;touch-action:pan-y pinch-zoom;user-select:none}
 .field-chart button{display:grid;place-items:center;cursor:pointer;color:var(--ink);padding:0;background:#0a0b0ce8;border:1px solid var(--line)}
 .field-chart button:hover,.field-chart button:focus-visible{border-color:var(--amber);color:var(--amber)}
-.field-chart .expand{position:absolute;right:.65rem;top:.65rem;width:44px;height:44px}
+.field-chart .expand,.field-chart .autoplay-toggle{position:absolute;top:.65rem;width:44px;height:44px}
+.field-chart .expand{right:.65rem}
+.field-chart .autoplay-toggle{left:.65rem}
+.autoplay-toggle .play-icon{display:none}
+.autoplay-toggle.is-paused .pause-icon{display:none}
+.autoplay-toggle.is-paused .play-icon{display:block}
 .field-chart figcaption,.gallery-nav{display:flex;align-items:center;gap:.4rem}
 .field-chart figcaption{border-block:1px solid var(--line);justify-content:space-between;padding:.7rem .8rem;text-transform:uppercase;font:500 .8rem/1.35 var(--display);letter-spacing:.06em;color:var(--muted)}
 .field-chart strong{display:block;font-size:1rem;color:var(--ink)}
